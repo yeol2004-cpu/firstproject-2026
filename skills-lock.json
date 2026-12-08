@@ -21,6 +21,13 @@
       "source": "coreyhaines31/marketingskills",
       "sourceType": "github"
     },
+    "agent-cost-report": {
+      "commit": "2169963d0d5ce7064ba278e8ead8aaf89b8d4b27",
+      "computedHash": "316a4cf0cbf68d8e09e0464d7f33cc5dd904f3574ca9977b31536ddb6f3791d2",
+      "skillPath": "plugin/skills/agent-cost-report/SKILL.md",
+      "source": "thedotmack/claude-mem",
+      "sourceType": "github"
+    },
     "ai-seo": {
       "commit": "b985a4d730746020a35e0cc5b40b41ce09b296d4",
       "computedHash": "b7e123912c0dfd0b2b6b5fd7a2e862f161eeca7152c2764cb307eb82b1750e30",
@@ -49,6 +56,20 @@
       "source": "coreyhaines31/marketingskills",
       "sourceType": "github"
     },
+    "babysit": {
+      "commit": "2169963d0d5ce7064ba278e8ead8aaf89b8d4b27",
+      "computedHash": "407cb3f1ddfb19e3f841e9353393f9f08e63708c369d2270967aec1952ae7836",
+      "skillPath": "plugin/skills/babysit/SKILL.md",
+      "source": "thedotmack/claude-mem",
+      "sourceType": "github"
+    },
+    "backup-setup": {
+      "commit": "2169963d0d5ce7064ba278e8ead8aaf89b8d4b27",
+      "computedHash": "ab4c8a257fc10da43e4562d062cf1043dd6cb88465d42984b451a20d35cf825d",
+      "skillPath": "plugin/skills/backup-setup/SKILL.md",
+      "source": "thedotmack/claude-mem",
+      "sourceType": "github"
+    },
     "banner-design": {
       "commit": "a3cceff753ff78e86908584bf1c36e4fbfb4365b",
       "computedHash": "4b22f6f48afc6fcd72e6f3ae106a4dca11b33b88221efded1f5c62d8f9afb50d",
@@ -63,11 +84,46 @@
       "source": "nextlevelbuilder/ui-ux-pro-max-skill",
       "sourceType": "github"
     },
+    "build": {
+      "commit": "2169963d0d5ce7064ba278e8ead8aaf89b8d4b27",
+      "computedHash": "005afbc5fceca5d35be1f8bccfe10e8610e35b4a32e27433636c4fac6293ca60",
+      "skillPath": "plugin/skills/build/SKILL.md",
+      "source": "thedotmack/claude-mem",
+      "sourceType": "github"
+    },
+    "build-and-release": {
+      "commit": "2169963d0d5ce7064ba278e8ead8aaf89b8d4b27",
+      "computedHash": "af754b5f1dfc0ac4f0e33f52209bde8326c5e7fb4d3d1d629b77e882abd0bb08",
+      "skillPath": "plugin/skills/build-and-release/SKILL.md",
+      "source": "thedotmack/claude-mem",
+      "sourceType": "github"
+    },
+    "ccs-align": {
+      "commit": "2169963d0d5ce7064ba278e8ead8aaf89b8d4b27",
+      "computedHash": "eee90c938de0d0c0c53bc7ea42f0eef7ed3f6b42afeade3b8fa5cf785cb7bfdb",
+      "skillPath": "plugin/skills/ccs-align/SKILL.md",
+      "source": "thedotmack/claude-mem",
+      "sourceType": "github"
+    },
+    "childhood": {
+      "commit": "2169963d0d5ce7064ba278e8ead8aaf89b8d4b27",
+      "computedHash": "8f5694e9f9a83b63c4b834fef58593790335e13f0baaed25690704f7c09bee4a",
+      "skillPath": "plugin/skills/childhood/SKILL.md",
+      "source": "thedotmack/claude-mem",
+      "sourceType": "github"
+    },
     "churn-prevention": {
       "commit": "b985a4d730746020a35e0cc5b40b41ce09b296d4",
       "computedHash": "de31f41ad671c6237b61423a475eb9b9f7973a4eb629a3c38bbf7b49e24aabbe",
       "skillPath": "skills/churn-prevention/SKILL.md",
       "source": "coreyhaines31/marketingskills",
+      "sourceType": "github"
+    },
+    "cloud-sync": {
+      "commit": "2169963d0d5ce7064ba278e8ead8aaf89b8d4b27",
+      "computedHash": "d47dc9f776c7de56a75f51c3a6357d6274274207fc3edc87e752b58b13b15b8c",
+      "skillPath": "plugin/skills/cloud-sync/SKILL.md",
+      "source": "thedotmack/claude-mem",
       "sourceType": "github"
     },
     "co-marketing": {
@@ -89,6 +145,13 @@
       "computedHash": "20973073c347b9aeccb6933aea1cfb6f3748f314af761673432ffd9ed6ad1e0c",
       "skillPath": "skills/community-marketing/SKILL.md",
       "source": "coreyhaines31/marketingskills",
+      "sourceType": "github"
+    },
+    "community-sweep": {
+      "commit": "2169963d0d5ce7064ba278e8ead8aaf89b8d4b27",
+      "computedHash": "abdeb44fc1156e2f6251bf92b0513e3d1fe64550e053c96df721c76143809cda",
+      "skillPath": ".claude/skills/community-sweep/SKILL.md",
+      "source": "thedotmack/claude-mem",
       "sourceType": "github"
     },
     "competitor-profiling": {
@@ -154,6 +217,13 @@
       "source": "nextlevelbuilder/ui-ux-pro-max-skill",
       "sourceType": "github"
     },
+    "design-is": {
+      "commit": "2169963d0d5ce7064ba278e8ead8aaf89b8d4b27",
+      "computedHash": "922a541a777b5a1f9ae8b733cdc504106625d6bf21d8490d51f72d4e96b40850",
+      "skillPath": "plugin/skills/design-is/SKILL.md",
+      "source": "thedotmack/claude-mem",
+      "sourceType": "github"
+    },
     "design-system": {
       "commit": "a3cceff753ff78e86908584bf1c36e4fbfb4365b",
       "computedHash": "eb1df1361aa7a518f1b33ff6293eba7fd20beb8313e748a46920f7f9df78ec65",
@@ -166,6 +236,13 @@
       "computedHash": "5d6c7a35c7fc89362c9d4db82f9c657ef600508dcc293e087a6f54ba306cea2c",
       "skillPath": "skills/directory-submissions/SKILL.md",
       "source": "coreyhaines31/marketingskills",
+      "sourceType": "github"
+    },
+    "do": {
+      "commit": "2169963d0d5ce7064ba278e8ead8aaf89b8d4b27",
+      "computedHash": "4e2b51239a8c93681b77082d6bd516cde0c268a8a395b4ffc4f4385c94a46a1f",
+      "skillPath": "plugin/skills/do/SKILL.md",
+      "source": "thedotmack/claude-mem",
       "sourceType": "github"
     },
     "emails": {
@@ -194,6 +271,20 @@
       "computedHash": "8ac6a6881df107a32d1ed74dc0d9ae52232c7416fe4acc37ae1f281f9668e49b",
       "skillPath": "skills/free-tools/SKILL.md",
       "source": "coreyhaines31/marketingskills",
+      "sourceType": "github"
+    },
+    "handoff": {
+      "commit": "2169963d0d5ce7064ba278e8ead8aaf89b8d4b27",
+      "computedHash": "47d7554158445b2469fed73e6402c8f0752d5e24eaf84b112850a12cb3c10c48",
+      "skillPath": "plugin/skills/handoff/SKILL.md",
+      "source": "thedotmack/claude-mem",
+      "sourceType": "github"
+    },
+    "how-it-works": {
+      "commit": "2169963d0d5ce7064ba278e8ead8aaf89b8d4b27",
+      "computedHash": "eb059548a77f80d5a159862184e0a8edd372c462a203114a8ad76a92d64d7546",
+      "skillPath": "plugin/skills/how-it-works/SKILL.md",
+      "source": "thedotmack/claude-mem",
       "sourceType": "github"
     },
     "hyperframes": {
@@ -231,6 +322,13 @@
       "source": "coreyhaines31/marketingskills",
       "sourceType": "github"
     },
+    "knowledge-agent": {
+      "commit": "2169963d0d5ce7064ba278e8ead8aaf89b8d4b27",
+      "computedHash": "3425e562e1e6817e0c70f19691d77a37846bb7990e390b6ca803dbfb80abb0de",
+      "skillPath": "plugin/skills/knowledge-agent/SKILL.md",
+      "source": "thedotmack/claude-mem",
+      "sourceType": "github"
+    },
     "launch": {
       "commit": "b985a4d730746020a35e0cc5b40b41ce09b296d4",
       "computedHash": "ea7699102ca69abb4fe293b02ccb7335cf9aa5a5d0151536ed4d4107b7393654",
@@ -245,11 +343,25 @@
       "source": "coreyhaines31/marketingskills",
       "sourceType": "github"
     },
+    "learn-codebase": {
+      "commit": "2169963d0d5ce7064ba278e8ead8aaf89b8d4b27",
+      "computedHash": "0dd06e52864fa37dda04718f7b14e99a52c22d59bb3bd4fd25fdbe48a96d045b",
+      "skillPath": "plugin/skills/learn-codebase/SKILL.md",
+      "source": "thedotmack/claude-mem",
+      "sourceType": "github"
+    },
     "link-building": {
       "commit": "b985a4d730746020a35e0cc5b40b41ce09b296d4",
       "computedHash": "828cd35f2f0c059f42d26ab6ee9fe426bff00f4e36d7f3d228d74e550773d227",
       "skillPath": "skills/link-building/SKILL.md",
       "source": "coreyhaines31/marketingskills",
+      "sourceType": "github"
+    },
+    "make-plan": {
+      "commit": "2169963d0d5ce7064ba278e8ead8aaf89b8d4b27",
+      "computedHash": "c76ca979e4a429b5265d005fb124683b019f0cd92c697eee66d9228c53ed8f86",
+      "skillPath": "plugin/skills/make-plan/SKILL.md",
+      "source": "thedotmack/claude-mem",
       "sourceType": "github"
     },
     "marketing-council": {
@@ -294,6 +406,27 @@
       "source": "heygen-com/hyperframes",
       "sourceType": "github"
     },
+    "mem-search": {
+      "commit": "2169963d0d5ce7064ba278e8ead8aaf89b8d4b27",
+      "computedHash": "65e79f9c473a80f8116f4b3de94c679cfe503580a63af2a1b298d348f9f17a34",
+      "skillPath": "plugin/skills/mem-search/SKILL.md",
+      "source": "thedotmack/claude-mem",
+      "sourceType": "github"
+    },
+    "mem-setup": {
+      "commit": "2169963d0d5ce7064ba278e8ead8aaf89b8d4b27",
+      "computedHash": "5fe98a67c949f293b40129f37a8b0b9ba47493f8f989ba9f8194df520f2a5129",
+      "skillPath": "cowork/skills/mem-setup/SKILL.md",
+      "source": "thedotmack/claude-mem",
+      "sourceType": "github"
+    },
+    "mode-creator": {
+      "commit": "2169963d0d5ce7064ba278e8ead8aaf89b8d4b27",
+      "computedHash": "f555f0569217e8f20ce1d3d9403d0902e72060aa592915524710b574d05d198f",
+      "skillPath": "plugin/skills/mode-creator/SKILL.md",
+      "source": "thedotmack/claude-mem",
+      "sourceType": "github"
+    },
     "offers": {
       "commit": "b985a4d730746020a35e0cc5b40b41ce09b296d4",
       "computedHash": "3641ad9980f4cfb0e5b8810b0cfecd7f724b9e0076152930c06de8884d1ad791",
@@ -301,11 +434,32 @@
       "source": "coreyhaines31/marketingskills",
       "sourceType": "github"
     },
+    "oh-my-issues": {
+      "commit": "2169963d0d5ce7064ba278e8ead8aaf89b8d4b27",
+      "computedHash": "86c15a9e1a52f7b6ca8cfbfef1546eec1850dda234864b24a9233ad939d6b8eb",
+      "skillPath": "plugin/skills/oh-my-issues/SKILL.md",
+      "source": "thedotmack/claude-mem",
+      "sourceType": "github"
+    },
     "onboarding": {
       "commit": "b985a4d730746020a35e0cc5b40b41ce09b296d4",
       "computedHash": "50ba91f0b8ec702dd803cc6d00af89d98067c3bb93e1a75732bacf5014dbd295",
       "skillPath": "skills/onboarding/SKILL.md",
       "source": "coreyhaines31/marketingskills",
+      "sourceType": "github"
+    },
+    "owner-goals": {
+      "commit": "2169963d0d5ce7064ba278e8ead8aaf89b8d4b27",
+      "computedHash": "3ba86f14c50791f9a2f6ea9463060eebd4f56c3c38c873ff7186a3286bee6cab",
+      "skillPath": "plugin/skills/owner-goals/SKILL.md",
+      "source": "thedotmack/claude-mem",
+      "sourceType": "github"
+    },
+    "pathfinder": {
+      "commit": "2169963d0d5ce7064ba278e8ead8aaf89b8d4b27",
+      "computedHash": "cbd848af3f3a9cf73e44c55b6175bca1c67db2458645b5f554a4d12cc925a5f2",
+      "skillPath": "plugin/skills/pathfinder/SKILL.md",
+      "source": "thedotmack/claude-mem",
       "sourceType": "github"
     },
     "paywalls": {
@@ -364,11 +518,25 @@
       "source": "coreyhaines31/marketingskills",
       "sourceType": "github"
     },
+    "release": {
+      "commit": "2169963d0d5ce7064ba278e8ead8aaf89b8d4b27",
+      "computedHash": "0f428347abc0a42e0837abe5bc8f87ca6251c7eedb74d757bdea5734507a7bec",
+      "skillPath": "plugin/skills/release/SKILL.md",
+      "source": "thedotmack/claude-mem",
+      "sourceType": "github"
+    },
     "remotion-to-hyperframes": {
       "commit": "ca7744fd14c3d2ac246f9ddfa6e3e2c6af0df9ef",
       "computedHash": "b7df788e5fc91efab4fd827beb70156286d74db7af6cdf8a651336a0b9006134",
       "skillPath": "skills/remotion-to-hyperframes/SKILL.md",
       "source": "heygen-com/hyperframes",
+      "sourceType": "github"
+    },
+    "request-progress": {
+      "commit": "2169963d0d5ce7064ba278e8ead8aaf89b8d4b27",
+      "computedHash": "50c963607571aca4a05d61c82adbd5ba78dbb732ab3c07166741cc6b5181ba85",
+      "skillPath": "plugin/skills/request-progress/SKILL.md",
+      "source": "thedotmack/claude-mem",
       "sourceType": "github"
     },
     "reverse-any-video": {
@@ -406,6 +574,13 @@
       "source": "coreyhaines31/marketingskills",
       "sourceType": "github"
     },
+    "screenpipe": {
+      "commit": "2169963d0d5ce7064ba278e8ead8aaf89b8d4b27",
+      "computedHash": "cc2f6b14bef4754c59e71ab830cc368e492bec8a1b1c7821d07af792ac0840e2",
+      "skillPath": "plugin/skills/screenpipe/SKILL.md",
+      "source": "thedotmack/claude-mem",
+      "sourceType": "github"
+    },
     "seo-audit": {
       "commit": "b985a4d730746020a35e0cc5b40b41ce09b296d4",
       "computedHash": "1fcd5ce59043593504eefc9c03033667891d663d8c7968fd5d7ced2d7f0d9e1b",
@@ -441,6 +616,13 @@
       "source": "heygen-com/hyperframes",
       "sourceType": "github"
     },
+    "smart-explore": {
+      "commit": "2169963d0d5ce7064ba278e8ead8aaf89b8d4b27",
+      "computedHash": "094a6320da6b471e3750b9f7735f7582daa1d732c445d7dea1a59a28b2718075",
+      "skillPath": "plugin/skills/smart-explore/SKILL.md",
+      "source": "thedotmack/claude-mem",
+      "sourceType": "github"
+    },
     "sms": {
       "commit": "b985a4d730746020a35e0cc5b40b41ce09b296d4",
       "computedHash": "cdbf361bee341b17188d0279ca714e1a1a211b7ed7cf4a55e6a88a600d2358e7",
@@ -455,11 +637,25 @@
       "source": "coreyhaines31/marketingskills",
       "sourceType": "github"
     },
+    "standup": {
+      "commit": "2169963d0d5ce7064ba278e8ead8aaf89b8d4b27",
+      "computedHash": "ab64daa7894e1a05d493881b849ce11d75c4ab9fa1c2c423b9f61f8acc486281",
+      "skillPath": "plugin/skills/standup/SKILL.md",
+      "source": "thedotmack/claude-mem",
+      "sourceType": "github"
+    },
     "style-sampling": {
       "commit": "ca7744fd14c3d2ac246f9ddfa6e3e2c6af0df9ef",
       "computedHash": "252b0519559a5678fad96ea7e6849f9433237fec7becf6bc4bcf63d8529781be",
       "skillPath": "skills/style-sampling/SKILL.md",
       "source": "heygen-com/hyperframes",
+      "sourceType": "github"
+    },
+    "timeline-report": {
+      "commit": "2169963d0d5ce7064ba278e8ead8aaf89b8d4b27",
+      "computedHash": "0c7721fc6a8301a1684269843787a19894daa6ce032db9b45f580e431cbe7f36",
+      "skillPath": "plugin/skills/timeline-report/SKILL.md",
+      "source": "thedotmack/claude-mem",
       "sourceType": "github"
     },
     "ui-styling": {
@@ -476,11 +672,39 @@
       "source": "nextlevelbuilder/ui-ux-pro-max-skill",
       "sourceType": "github"
     },
+    "version-bump": {
+      "commit": "2169963d0d5ce7064ba278e8ead8aaf89b8d4b27",
+      "computedHash": "62e9094c1688843d8d352642a2b4ef1d9efbed0a909d1a10d39609c040b1e921",
+      "skillPath": "plugin/skills/version-bump/SKILL.md",
+      "source": "thedotmack/claude-mem",
+      "sourceType": "github"
+    },
     "video": {
       "commit": "b985a4d730746020a35e0cc5b40b41ce09b296d4",
       "computedHash": "76445cee7d4c53d0a64a24967e6e6d4835a8626c785ac5b34cb8d1d79a88eaf3",
       "skillPath": "skills/video/SKILL.md",
       "source": "coreyhaines31/marketingskills",
+      "sourceType": "github"
+    },
+    "weekly-digests": {
+      "commit": "2169963d0d5ce7064ba278e8ead8aaf89b8d4b27",
+      "computedHash": "577ac5b46a39a2c26d051320593e1d8badb4b7f8c46dadfa77e72ad2ae10f3bc",
+      "skillPath": "plugin/skills/weekly-digests/SKILL.md",
+      "source": "thedotmack/claude-mem",
+      "sourceType": "github"
+    },
+    "what-the": {
+      "commit": "2169963d0d5ce7064ba278e8ead8aaf89b8d4b27",
+      "computedHash": "658b9de124cd93af770da5af19080f43c4d445996b8332b1aea391b60a9093e1",
+      "skillPath": "plugin/skills/what-the/SKILL.md",
+      "source": "thedotmack/claude-mem",
+      "sourceType": "github"
+    },
+    "wowerpoint": {
+      "commit": "2169963d0d5ce7064ba278e8ead8aaf89b8d4b27",
+      "computedHash": "ec1b616957d9fad1a48ebb0375af8ae894c91f84bb56f9c203bf60166d656df2",
+      "skillPath": "plugin/skills/wowerpoint/SKILL.md",
+      "source": "thedotmack/claude-mem",
       "sourceType": "github"
     }
   },
